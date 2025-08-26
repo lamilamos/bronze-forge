@@ -3,3 +3,4 @@
 - 2025-08-12: document deployment steps
 - 2025-08-15: add metadata generation script
 - 2025-08-26: tweak gas limits in config
+- 2025-08-26: add batch mint support
