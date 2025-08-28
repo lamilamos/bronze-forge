@@ -5,3 +5,4 @@
 - 2025-08-26: tweak gas limits in config
 - 2025-08-26: add batch mint support
 - 2025-08-27: fix royalty calculation
+- 2025-08-28: bump dependency versions
