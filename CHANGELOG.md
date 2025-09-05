@@ -11,3 +11,4 @@
 - 2025-09-04: configure hardhat network
 - 2025-09-05: add frontend skeleton
 - 2025-09-05: add frontend skeleton
+- 2025-09-05: refactor contract for gas efficiency
