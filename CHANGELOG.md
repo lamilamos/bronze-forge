@@ -9,3 +9,4 @@
 - 2025-08-28: reduce contract size
 - 2025-08-31: add frontend skeleton
 - 2025-09-04: configure hardhat network
+- 2025-09-05: add frontend skeleton
